@@ -1,0 +1,16 @@
+O-3pm AM
+O-4pm AM
+O-3:30pm AM
+O-4:30pm AM
+9am-3:15pm AM
+9am-4:15pm AM
+10am-3:00pm AM
+10am-3:15pm AM
+10am-4:15pm AM
+10:30am-4:30pm AM
+11am-4:15pm AM
+11:30am-7:30pm MID
+3pm-C PM
+4pm-C PM
+4pm-9 PM
+5pm-C PM

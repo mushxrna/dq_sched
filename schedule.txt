@@ -1,0 +1,160 @@
+WARNINGS
+  - Saturday PM is short-staffed
+  - Sunday PM is short-staffed
+  - Sunday PM: no one scheduled can cover Kitchen-Table
+  - Sunday PM: no one scheduled can cover Kitchen-Dishes
+
+MONDAY
+  requires: AM 2 mgr / 3 emp | MID 1 | PM 2 mgr / 4 emp
+  DREW       8:30 AM - 3:00 PM  (AM) [O-3pm] {DT}
+  EMMA_J     8:30 AM - 3:00 PM  (AM) [O-3pm] {F}
+  EVAN       4:00 PM - 10:00 PM  (PM) [4pm-C] [Manager]
+  JAYLIN     11:30 AM - 7:30 PM  (MID) [11:30am-7:30pm] [Manager]
+  JON        8:30 AM - 4:00 PM  (AM) [O-4pm] [Manager]
+  MARLYN     8:30 AM - 3:00 PM  (AM) [O-3pm] [Manager] {KT-T}
+  NATHANIEL  8:30 AM - 3:00 PM  (AM) [O-3pm] [Under 16] {M}
+  NOAH       4:00 PM - 10:00 PM  (PM) [4pm-C] {KT-D}
+  SHAILA     4:00 PM - 10:00 PM  (PM) [4pm-C] {F}
+  SHANIECE   4:00 PM - 10:00 PM  (PM) [4pm-C] [Manager] {DTP}
+  TRAMEZ     4:00 PM - 10:00 PM  (PM) [4pm-C] {KT-T}
+  VANN       4:00 PM - 10:00 PM  (PM) [4pm-C] {DT}
+  ZYANNA     4:00 PM - 10:00 PM  (PM) [4pm-C] {M}
+  coverage: AM 2/2 mgr, 3/3 emp | MID 1/1 | PM 2/2 mgr, 5/4 emp
+  stations: AM F+ M+ DT+ KT-T+ | PM F+ M+ DT+ KT-T+ KT-D+ DTP+
+
+TUESDAY
+  requires: AM 2 mgr / 3 emp | MID 1 | PM 3 mgr / 4 emp
+  AYDEN      4:00 PM - 10:00 PM  (PM) [4pm-C] {M}
+  CHLOE      10:00 AM - 3:00 PM  (AM) [10am-3:00pm] {FLT}
+  EMMA_J     8:30 AM - 3:00 PM  (AM) [O-3pm] {M}
+  GAGE       4:00 PM - 10:00 PM  (PM) [4pm-C] [Manager] {F}
+  JAYLIN     3:00 PM - 10:00 PM  (PM) [3pm-C] [Manager] {DTP}
+  JEREMIAH_G 4:00 PM - 10:00 PM  (PM) [4pm-C] {KT-T}
+  JON        8:30 AM - 4:00 PM  (AM) [O-4pm] [Manager] {DT}
+  LILY       8:30 AM - 3:00 PM  (AM) [O-3pm] {F}
+  MARLYN     8:30 AM - 3:00 PM  (AM) [O-3pm] [Manager] {KT-T}
+  NATHAN     4:00 PM - 9:00 PM  (PM) [4pm-9] [Under 16] {DT}
+  SAGE       11:30 AM - 7:30 PM  (MID) [11:30am-7:30pm]
+  SHANIECE   4:00 PM - 10:00 PM  (PM) [4pm-C] [Manager] {KT-D}
+  VANN       4:00 PM - 10:00 PM  (PM) [4pm-C] {FLT}
+  coverage: AM 2/2 mgr, 3/3 emp | MID 1/1 | PM 3/3 mgr, 4/4 emp
+  stations: AM F+ M+ DT+ KT-T+ | PM F+ M+ DT+ KT-T+ KT-D+ DTP+
+
+WEDNESDAY
+  requires: AM 2 mgr / 3 emp | MID 1 | PM 3 mgr / 4 emp
+  CHLOE      10:00 AM - 3:00 PM  (AM) [10am-3:00pm] {M}
+  EMMA_J     8:30 AM - 3:00 PM  (AM) [O-3pm] {DT}
+  EVAN       4:00 PM - 10:00 PM  (PM) [4pm-C] [Manager] {DTP}
+  GAGE       4:00 PM - 10:00 PM  (PM) [4pm-C] [Manager] {F}
+  JON        8:30 AM - 4:00 PM  (AM) [O-4pm] [Manager]
+  MARLYN     8:30 AM - 3:00 PM  (AM) [O-3pm] [Manager] {KT-T}
+  NATHANIEL  8:30 AM - 3:00 PM  (AM) [O-3pm] [Under 16] {F}
+  NILYNN     4:00 PM - 10:00 PM  (PM) [4pm-C] [Manager]
+  NOAH       4:00 PM - 10:00 PM  (PM) [4pm-C] {M}
+  SAGE       11:30 AM - 7:30 PM  (MID) [11:30am-7:30pm]
+  SHAILA     4:00 PM - 10:00 PM  (PM) [4pm-C] {DT}
+  TRAMEZ     4:00 PM - 10:00 PM  (PM) [4pm-C] {KT-T}
+  ZYANNA     4:00 PM - 10:00 PM  (PM) [4pm-C] {KT-D}
+  coverage: AM 2/2 mgr, 3/3 emp | MID 1/1 | PM 3/3 mgr, 4/4 emp
+  stations: AM F+ M+ DT+ KT-T+ | PM F+ M+ DT+ KT-T+ KT-D+ DTP+
+
+THURSDAY
+  requires: AM 1 mgr / 4 emp | MID 1 | PM 3 mgr / 4 emp
+  DREW       11:30 AM - 7:30 PM  (MID) [11:30am-7:30pm]
+  EMMA_B     4:00 PM - 10:00 PM  (PM) [4pm-C] {M}
+  EMMA_J     3:00 PM - 10:00 PM  (PM) [3pm-C] {DTP}
+  EVAN       4:00 PM - 10:00 PM  (PM) [4pm-C] [Manager] {KT-D}
+  GAGE       4:00 PM - 10:00 PM  (PM) [4pm-C] [Manager] {F}
+  JAYLIN     4:00 PM - 10:00 PM  (PM) [4pm-C] [Manager]
+  JEREMIAH_G 4:00 PM - 10:00 PM  (PM) [4pm-C] {KT-T}
+  LILY       8:30 AM - 3:00 PM  (AM) [O-3pm] {FLT}
+  MARLYN     8:30 AM - 3:00 PM  (AM) [O-3pm] [Manager] {KT-T}
+  NATHAN     4:00 PM - 9:00 PM  (PM) [4pm-9] [Under 16] {DT}
+  NATHANIEL  8:30 AM - 3:00 PM  (AM) [O-3pm] [Under 16] {DT}
+  SAGE       8:30 AM - 3:00 PM  (AM) [O-3pm] {F}
+  TALAN      8:30 AM - 4:00 PM  (AM) [O-4pm] [Under 16] {M}
+  coverage: AM 1/1 mgr, 4/4 emp | MID 1/1 | PM 3/3 mgr, 4/4 emp
+  stations: AM F+ M+ DT+ KT-T+ | PM F+ M+ DT+ KT-T+ KT-D+ DTP+
+
+FRIDAY
+  requires: AM 2 mgr / 4 emp | MID 1 | PM 3 mgr / 4 emp
+  AYDEN      4:00 PM - 10:00 PM  (PM) [4pm-C] {M}
+  DREW       8:30 AM - 3:00 PM  (AM) [O-3pm] {F}
+  GAGE       4:00 PM - 10:00 PM  (PM) [4pm-C] [Manager] {F}
+  JAYLIN     8:30 AM - 3:00 PM  (AM) [O-3pm] [Manager]
+  LILY       8:30 AM - 3:00 PM  (AM) [O-3pm] {FLT}
+  MARLYN     8:30 AM - 3:00 PM  (AM) [O-3pm] [Manager] {KT-T}
+  NATHAN     4:00 PM - 9:00 PM  (PM) [4pm-9] [Under 16] {FLT}
+  NILYNN     4:00 PM - 10:00 PM  (PM) [4pm-C] [Manager] {KT-D}
+  NOAH       11:30 AM - 7:30 PM  (MID) [11:30am-7:30pm]
+  SAGE       8:30 AM - 3:00 PM  (AM) [O-3pm] {M}
+  SHAILA     4:00 PM - 10:00 PM  (PM) [4pm-C] {DT}
+  SHANIECE   4:00 PM - 10:00 PM  (PM) [4pm-C] [Manager] {DTP}
+  TALAN      8:30 AM - 4:00 PM  (AM) [O-4pm] [Under 16] {DT}
+  TRAMEZ     4:00 PM - 10:00 PM  (PM) [4pm-C] {KT-T}
+  coverage: AM 2/2 mgr, 4/4 emp | MID 1/1 | PM 3/3 mgr, 4/4 emp
+  stations: AM F+ M+ DT+ KT-T+ | PM F+ M+ DT+ KT-T+ KT-D+ DTP+
+
+SATURDAY
+  requires: AM 2 mgr / 4 emp | MID 1 | PM 3 mgr / 5 emp
+  AYDEN      4:00 PM - 10:00 PM  (PM) [4pm-C] {M}
+  CHLOE      3:00 PM - 10:00 PM  (PM) [3pm-C] {DTP}
+  EMMA_B     4:00 PM - 10:00 PM  (PM) [4pm-C] {DT}
+  GAGE       11:30 AM - 7:30 PM  (MID) [11:30am-7:30pm] [Manager]
+  JEREMIAH_G 8:30 AM - 3:00 PM  (AM) [O-3pm] {F}
+  JON        8:30 AM - 4:00 PM  (AM) [O-4pm] [Manager]
+  NILYNN     4:00 PM - 10:00 PM  (PM) [4pm-C] [Manager] {KT-D}
+  NOAH       3:00 PM - 10:00 PM  (PM) [3pm-C] {F}
+  SAGE       3:00 PM - 10:00 PM  (PM) [3pm-C] {KT-T}
+  SHAILA     8:30 AM - 3:00 PM  (AM) [O-3pm] {DT}
+  SHANIECE   8:30 AM - 3:00 PM  (AM) [O-3pm] [Manager]
+  TRAMEZ     8:30 AM - 3:00 PM  (AM) [O-3pm] {KT-T}
+  ZYANNA     8:30 AM - 3:00 PM  (AM) [O-3pm] {M}
+  coverage: AM 2/2 mgr, 4/4 emp | MID 1/1 | PM 1/3 mgr, 5/5 emp  SHORT-STAFFED
+  stations: AM F+ M+ DT+ KT-T+ | PM F+ M+ DT+ KT-T+ KT-D+ DTP+
+
+SUNDAY
+  requires: AM 2 mgr / 4 emp | MID 0 | PM 2 mgr / 5 emp
+  DREW       8:30 AM - 3:00 PM  (AM) [O-3pm] {M}
+  EMILY      8:30 AM - 4:00 PM  (AM) [O-4pm] [Manager]
+  EVAN       4:00 PM - 10:00 PM  (PM) [4pm-C] [Manager] {M}
+  JAYLIN     3:00 PM - 10:00 PM  (PM) [3pm-C] [Manager] {F}
+  JEREMIAH_G 8:30 AM - 3:00 PM  (AM) [O-3pm] {FLT}
+  LILY       3:00 PM - 10:00 PM  (PM) [3pm-C] {FLT}
+  MARLYN     8:30 AM - 3:00 PM  (AM) [O-3pm] [Manager] {KT-T}
+  MUSA       4:00 PM - 10:00 PM  (PM) [4pm-C] {FLT}
+  NILYNN     4:00 PM - 10:00 PM  (PM) [4pm-C] [Manager] {DT}
+  VANN       8:30 AM - 3:00 PM  (AM) [O-3pm] {DT}
+  ZYANNA     8:30 AM - 3:00 PM  (AM) [O-3pm] {F}
+  coverage: AM 2/2 mgr, 4/4 emp | MID 0/0 | PM 3/2 mgr, 2/5 emp  SHORT-STAFFED
+  stations: AM F+ M+ DT+ KT-T+ | PM F+ M+ DT+ KT-T- KT-D- DTP-
+
+WEEKLY SHIFTS
+  JON        4/5 shifts    30.0 hrs
+  MARLYN     6/6 shifts    39.0 hrs
+  TAKODA     0/0 shifts     0.0 hrs
+  NILYNN     4/4 shifts    24.0 hrs
+  JAYLIN     5/5 shifts    34.5 hrs
+  QUINN      0/0 shifts     0.0 hrs
+  EMILY      1/1 shifts     7.5 hrs
+  SHANIECE   4/5 shifts    24.5 hrs
+  EVAN       4/5 shifts    24.0 hrs
+  GAGE       5/5 shifts    32.0 hrs
+  JEREMIAH_G 4/4 shifts    25.0 hrs
+  EMMA_B     2/2 shifts    12.0 hrs
+  DREW       4/4 shifts    27.5 hrs
+  SAGE       5/5 shifts    36.0 hrs
+  VANN       3/3 shifts    18.5 hrs
+  ZYANNA     4/4 shifts    25.0 hrs
+  SHAILA     4/4 shifts    24.5 hrs
+  TRAMEZ     4/4 shifts    24.5 hrs
+  AUBREY     0/0 shifts     0.0 hrs
+  MUSA       1/2 shifts     6.0 hrs
+  NOAH       4/4 shifts    27.0 hrs
+  TALAN      2/2 shifts    15.0 hrs
+  NATHAN     3/3 shifts    15.0 hrs
+  NATHANIEL  3/3 shifts    19.5 hrs
+  AYDEN      3/3 shifts    18.0 hrs
+  EMMA_J     4/4 shifts    26.5 hrs
+  CHLOE      3/3 shifts    17.0 hrs
+  LILY       4/4 shifts    26.5 hrs

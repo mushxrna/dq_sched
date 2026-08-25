@@ -1,0 +1,28 @@
+JON | O-4pm | O-4pm | O-4pm | X | O-4pm | O-4pm | X | {Manager} {DAYS: 5} { F(O, C) M(O, C) DT(O, C) KT-T(O, C) KT-D(O, C) }
+MARLYN | O-4pm | O-4pm | O-4pm | O-4pm | O-4pm | X | O-4pm | {Manager} {DAYS: 6} { KT-T(O) KT-D(O) }
+TAKODA | X | X | X | X | X | X | X | {Manager} {DAYS: 0} { F(O, C) M(O, C) DT(O, C) KT-T(O, C) KT-D(O, C) }
+NILYNN | 4pm-C | 4pm-C | 4pm-C | 4pm-C | 4pm-C | 4pm-C | X | {Manager} {DAYS: 4} { F(O, C) M(O, C) DT(O, C) KT-T(O, C) KT-D(O, C) }
+JAYLIN | O-C | O-C | X | 4pm-C | O-C | X | O-C | {Manager} {DAYS: 5} { F(O, C) M(O, C) DT(O, C) KT-T(O, C) KT-D(O, C) }
+QUINN | X | X | X | X | X | X | X | {Manager} {DAYS: 0} { F(O, C) M(O, C) DT(O, C) KT-T(O, C) KT-D(O, C) }
+EMILY | O-4pm | X | O-4pm | O-4pm | O-4pm | X | O-4pm | {Manager} {DAYS: 1} { F(O) M(O) DT(O) KT-T(O) KT-D(O) }
+SHANIECE | 4pm-C | 4pm-C | X | 4pm-C | 4pm-C | O-C | X | {Manager} {DAYS: 5} { F(O, C) M(O, C) DT(O, C) KT-T(O, C) KT-D(O, C) }
+EVAN | 4pm-C | 4pm-C | 4pm-C | 4pm-C | 4pm-C | X | 4pm-C | {Manager} {DAYS: 5} { F(O, C) M(O, C) DT(O, C) KT-T(O, C) KT-D(O, C) }
+GAGE | 4pm-C | 4pm-C | 4pm-C | 4pm-C | 4pm-C | O-C | X | {Manager} {DAYS: 5} { F(C) M(C) DT(C) KT-T() KT-D(C) }
+JEREMIAH_G | 4pm-C | 4pm-C | 4pm-C | 4pm-C | 4pm-C | O-C | O-C | {DAYS: 4} { F(O, C) M() DT() KT-T(O, C) KT-D(O, C) }
+EMMA_B | X | X | X | 4pm-C | X | 4pm-C | X | {DAYS: 2} { F(O, C) M(O, C) DT(O, C) KT-T(O, C) KT-D(O, C) }
+DREW | O-C | O-C | X | O-C | O-C | O-C | O-C | {DAYS: 4} { F(O, C) M(O, C) DT(O, C) KT-T(O, C) KT-D(O, C) }
+SAGE | X | O-C | O-C | O-C | O-C | O-C | O-C | {DAYS: 5} { F(O, C) M(O, C) DT(O, C) KT-T(O, C) KT-D(O, C) }
+VANN | 4pm-C | 4pm-C | 4pm-C | 4pm-C | X | O-C | O-C | {DAYS: 3} { F(O, C) M() DT(O, C) KT-T() KT-D() }
+ZYANNA | 4pm-C | X | 4pm-C | 4pm-C | X | O-C | O-C | {DAYS: 4} { F(O, C) M(O, C) DT(O, C) KT-T() KT-D(O, C) }
+SHAILA | 4pm-C | 4pm-C | 4pm-C | 4pm-C | 4pm-C | O-C | O-C | {DAYS: 4} { F(O, C) M() DT(O, C) KT-T() KT-D() }
+TRAMEZ | 4pm-C | 4pm-C | 4pm-C | 4pm-C | 4pm-C | O-C | O-C | {DAYS: 4} { F() M() DT() KT-T(O, C) KT-D(O, C) }
+AUBREY | X | X | X | X | X | X | X | {DAYS: 0} { F(O, C) M(O, C) DT(O, C) KT-T(O, C) KT-D(O, C) }
+MUSA | X | X | X | X | X | 4pm-C | 4pm-C | {DAYS: 2} { F(O, C) M() DT() KT-T() KT-D() }
+NOAH | 4pm-C | X | 4pm-C | X | O-C | O-C | X | {DAYS: 4} { F(O, C) M(O, C) DT(O, C) KT-T(O, C) KT-D(O, C) }
+TALAN | O-4pm | O-4pm | O-4pm | O-4pm | O-4pm | X | X | {Under 16} {DAYS: 2} { F(O) M(O) DT(O) KT-T(O) KT-D(O) }
+NATHAN | X | 4pm-9pm | X | 4pm-9pm | 4pm-9pm | 4pm-9pm | O-9pm | {Under 16} {DAYS: 3} { F(O, C) M() DT(O, C) KT-T() KT-D() }
+NATHANIEL | O-9pm | O-9pm | O-9pm | O-9pm | O-9pm | O-9pm | O-9pm | {Under 16} {DAYS: 3} { F(O, C) M(O) DT(O, C) KT-T() KT-D() }
+AYDEN | 4pm-C | 4pm-C | 4pm-C | 4pm-C | 4pm-C | 4pm-C | 4pm-C | {DAYS: 3} { F(O, C) M(O, C) DT(O, C) KT-T() KT-D() }
+EMMA_J | O-C | O-C | O-C | O-C | O-C | O-C | O-C | {DAYS: 4} { F(O, C) M(O, C) DT(O, C) KT-T() KT-D() }
+CHLOE | 10am-3pm | 10am-3pm | 10am-3pm | 10am-3pm | 10am-3pm | O-C | O-C | {DAYS: 3} { F(O, C) M(O, C) DT() KT-T() KT-D() }
+LILY | O-C | O-C | O-C | O-C | O-C | O-C | O-C | {DAYS: 4} { F(O, C) M() DT() KT-T() KT-D() }

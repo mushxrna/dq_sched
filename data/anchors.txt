@@ -1,0 +1,14 @@
+MARLYN | Monday | O-3pm
+MARLYN | Tuesday | O-3pm
+MARLYN | Wednesday | O-3pm
+MARLYN | Thursday | O-3pm
+MARLYN | Friday | O-3pm
+MARLYN | Sunday | O-3pm
+GAGE | Tuesday | 4pm-C
+GAGE | Wednesday | 4pm-C
+GAGE | Thursday | 4pm-C
+GAGE | Friday | 4pm-C
+GAGE | Saturday | 11:30am-7:30pm
+EVAN | Sunday | 4pm-C
+NILYNN | Sunday | 4pm-C
+JAYLIN | Sunday | 3pm-C
